@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="700.0" style="-fx-background-color: #9370db;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sample.xxx.Home2Controller">
+    <children>
+        <AnchorPane layoutX="-1.0" layoutY="69.0" prefHeight="330.0" prefWidth="700.0" style="-fx-background-color: #ffffff;">
+            <children>
+                <Button fx:id="dobavButton" layoutX="62.0" layoutY="125.0" mnemonicParsing="false" style="-fx-background-color: #e6e6fa;" text="Добавить заправку">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Button>
+                <Button fx:id="redactButton" layoutX="62.0" layoutY="47.0" mnemonicParsing="false" style="-fx-background-color: #e6e6fa;" text="Редактировать данные">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Button>
+                <Button fx:id="prosmButton" layoutX="62.0" layoutY="208.0" mnemonicParsing="false" style="-fx-background-color: #e6e6fa;" text="Просмотреть историю заправок">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Button>
+                <Label layoutX="29.0" layoutY="53.0" text="1.">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+                <Label layoutX="29.0" layoutY="214.0" text="3.">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+                <Label layoutX="31.0" layoutY="131.0" text="2.">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+                <Button fx:id="nazadButton" layoutX="608.0" layoutY="272.0" mnemonicParsing="false" style="-fx-background-color: #e6e6fa;" text="Назад">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+            </children>
+        </AnchorPane>
+        <Label layoutX="262.0" layoutY="14.0" text="Просмотр функций">
+            <font>
+                <Font name="System Bold" size="24.0" />
+            </font>
+        </Label>
+    </children>
+</AnchorPane>
